@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+
+# keep the LOL dataset, ignore any other data (for example synthetic test data)
+data/*
+!data/.gitkeep
+!data/LOL/
